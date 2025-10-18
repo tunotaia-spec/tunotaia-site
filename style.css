@@ -1,0 +1,385 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  color: #333;
+  background-color: #fff9f9;
+  overflow-x: hidden;
+}
+
+/* HEADER */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 50px;
+  background-color: #fff;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+header .logo {
+  width: 100px;
+}
+
+nav a {
+  margin: 0 15px;
+  text-decoration: none;
+  color: #444;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+nav a:hover {
+  color: #ff6f61;
+}
+
+.btn-header {
+  background-color: #ff6f61;
+  color: white;
+  padding: 10px 18px;
+  border-radius: 25px;
+  font-weight: 600;
+  transition: background 0.3s;
+}
+
+.btn-header:hover {
+  background-color: #ff8a7a;
+}
+
+/* HERO */
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 80px 60px;
+  flex-wrap: wrap;
+}
+
+.hero-text {
+  flex: 1 1 45%;
+  min-width: 300px;
+}
+
+.hero-text h1 {
+  font-size: 2.5rem;
+  line-height: 1.3;
+  color: #2d2d2d;
+}
+
+.hero-text span {
+  color: #ff6f61;
+}
+
+.hero-text p {
+  margin: 20px 0;
+  font-size: 1.1rem;
+  color: #555;
+}
+
+.btn-principal {
+  display: inline-block;
+  background-color: #ffd85e;
+  color: #333;
+  padding: 15px 30px;
+  border-radius: 30px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: background 0.3s, transform 0.2s;
+}
+
+.btn-principal:hover {
+  background-color: #ffe47c;
+  transform: scale(1.05);
+}
+
+.hero-image {
+  flex: 1 1 45%;
+  text-align: center;
+}
+
+.hero-image img {
+  width: 100%;
+  max-width: 400px;
+  animation: float 3s ease-in-out infinite;
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}
+
+/* STEPS */
+.steps {
+  text-align: center;
+  padding: 80px 20px;
+  background-color: #fffaf0;
+}
+
+.steps h2 {
+  font-size: 2rem;
+  margin-bottom: 50px;
+}
+
+.steps-container {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+
+.step {
+  background-color: #fff;
+  border-radius: 20px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+  padding: 30px;
+  width: 250px;
+  transition: transform 0.3s;
+}
+
+.step:hover {
+  transform: translateY(-5px);
+}
+
+.step img {
+  width: 60px;
+  margin-bottom: 15px;
+}
+
+/* SAMPLES */
+.samples {
+  text-align: center;
+  padding: 80px 20px;
+}
+
+.samples h2 {
+  font-size: 2rem;
+  margin-bottom: 40px;
+}
+
+.sample-grid {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+
+.sample {
+  background-color: #fff;
+  border-radius: 20px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+  padding: 20px;
+  width: 220px;
+}
+
+.sample img {
+  width: 100%;
+  border-radius: 15px;
+}
+
+.btn-play {
+  margin-top: 15px;
+  background-color: #ff6f61;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 25px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: background 0.3s;
+}
+
+.btn-play:hover {
+  background-color: #ff8a7a;
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  padding: 25px;
+  background-color: #fff;
+  color: #777;
+  font-size: 0.9rem;
+}
+
+@media (max-width: 768px) {
+  header {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .hero {
+    flex-direction: column;
+    text-align: center;
+    padding: 50px 20px;
+  }
+
+  .hero-text {
+    order: 2;
+  }
+
+  .hero-image {
+    order: 1;
+  }
+
+  .steps-container,
+  .sample-grid {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+.step img {
+  width: 70px;
+  height: 70px;
+  margin-bottom: 10px;
+  transition: transform 0.3s;
+}
+
+.step:hover img {
+  transform: scale(1.1) rotate(5deg);
+}
+
+/* PAGE FORMULAIRE */
+.formulaire-page {
+  background-color: #fffaf0;
+}
+
+.formulaire-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 80vh;
+  padding: 40px 20px;
+}
+
+.formulaire-box {
+  background-color: #fff;
+  padding: 40px;
+  border-radius: 25px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+  max-width: 600px;
+  width: 100%;
+  text-align: center;
+}
+
+.formulaire-box h1 {
+  font-size: 1.8rem;
+  color: #ff6f61;
+  margin-bottom: 15px;
+}
+
+.formulaire-box p {
+  color: #555;
+  margin-bottom: 30px;
+}
+
+.form-group {
+  text-align: left;
+  margin-bottom: 20px;
+}
+
+label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: 600;
+  color: #444;
+}
+
+input, select, textarea {
+  width: 100%;
+  padding: 12px 15px;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+  font-size: 1rem;
+  transition: border 0.3s;
+}
+
+input:focus, select:focus, textarea:focus {
+  border-color: #ff6f61;
+  outline: none;
+}
+
+.message {
+  margin-top: 20px;
+  font-weight: 600;
+}
+/* 🌍 Sélecteur de langue moderne */
+.lang-switch {
+  display: inline-flex;
+  background-color: #ffe8e3;
+  border-radius: 20px;
+  padding: 3px 5px;
+  margin-left: 15px;
+}
+
+.lang-switch a {
+  color: #444;
+  font-weight: 600;
+  text-decoration: none;
+  padding: 6px 12px;
+  border-radius: 15px;
+  font-size: 0.9rem;
+  transition: all 0.3s ease;
+}
+
+.lang-switch a:hover {
+  background-color: #ffb3a7;
+  color: #fff;
+}
+
+.lang-switch a.active {
+  background-color: #ff6f61;
+  color: #fff;
+}
+
+@media (max-width: 768px) {
+  .lang-switch {
+    margin-top: 10px;
+  }
+}
+.btn-play.playing {
+  background-color: #ffd85e;
+  color: #333;
+  transform: scale(1.05);
+}
+/* ===== Animation bouton de lecture ===== */
+.btn-play.loading {
+  position: relative;
+  width: 90px;
+  height: 40px;
+  border: 2px solid #ff4081;
+  border-radius: 10px;
+  background: transparent;
+  pointer-events: none;
+  overflow: hidden;
+}
+
+.btn-play.loading::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  margin: auto;
+  width: 20px;
+  height: 20px;
+  border: 3px solid #ff4081;
+  border-top-color: transparent;
+  border-radius: 50%;
+  animation: spin 0.8s linear infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+
+

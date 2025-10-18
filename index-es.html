@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Canciones personalizadas para niños</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" href="assets/logo.png" type="image/png" />
+</head>
+
+<body>
+  <header>
+    <img src="assets/logo.png" alt="Logo" class="logo" />
+    <nav>
+      <a href="#fonctionnement">Cómo funciona</a>
+      <a href="#exemples">Ejemplos</a>
+      <a href="formulaire-es.html" class="btn-header">Crear mi canción</a>
+
+      <!-- 🌍 Selector de idioma moderno -->
+      <div class="lang-switch">
+        <a href="index.html">FR</a>
+        <a href="index-en.html">EN</a>
+        <a href="index-es.html" class="active">ES</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-text">
+        <h1>La canción de tu hijo, <br><span>¡única en el mundo!</span></h1>
+        <p>Una canción personalizada con su nombre, sus gustos y toda su magia ✨</p>
+        <a href="formulaire-es.html" class="btn-principal">Crea mi canción ahora</a>
+      </div>
+      <div class="hero-image">
+        <img src="assets/child1.png" alt="Ilustración niño feliz" />
+      </div>
+    </section>
+
+    <section id="fonctionnement" class="steps">
+      <h2>¿Cómo funciona?</h2>
+      <div class="steps-container">
+        <div class="step">
+          <img src="assets/formulaire.png" alt="Ícono formulario" />
+          <h3>1. Completa el formulario</h3>
+          <p>Incluye el nombre, la edad y lo que más le gusta a tu hijo.</p>
+        </div>
+        <div class="step">
+          <img src="assets/guitar.png" alt="Ícono música" />
+          <h3>2. Componemos la canción</h3>
+          <p>En pocos momentos, se crea una canción mágica.</p>
+        </div>
+        <div class="step">
+          <img src="assets/lecteur.png" alt="Ícono reproducir" />
+          <h3>3. ¡Recíbela y escúchala!</h3>
+          <p>Una canción llena de amor para escuchar y compartir ❤️</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="exemples" class="samples">
+  <h2>Canciones de ejemplo</h2>
+  <div class="sample-grid">
+
+    <div class="sample">
+      <img src="assets/child2.png" alt="Niño 1" />
+      <button class="btn-play" data-audio="assets/audio1es.wav">▶ Escuchar</button>
+    </div>
+
+    <div class="sample">
+      <img src="assets/child3.png" alt="Niño 2" />
+      <button class="btn-play" data-audio="assets/audio2es.wav">▶ Escuchar</button>
+    </div>
+
+    <div class="sample">
+      <img src="assets/child4.png" alt="Niño 3" />
+      <button class="btn-play" data-audio="assets/audio3es.wav">▶ Escuchar</button>
+    </div>
+
+  </div>
+
+  <!-- Reproductor de audio oculto -->
+  <audio id="player" preload="none"></audio>
+</section>
+
+  </main>
+
+  <footer>
+    <p>© 2025 TuNota | Creado con ❤️</p>
+  </footer>
+    <script src="script.js"></script>
+</body>
+</html>

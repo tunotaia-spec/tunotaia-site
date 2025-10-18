@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Personalized songs for children</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" href="assets/logo.png" type="image/png" />
+</head>
+
+<body>
+  <header>
+    <img src="assets/logo.png" alt="Logo" class="logo" />
+    <nav>
+      <a href="#fonctionnement">How it works</a>
+      <a href="#exemples">Examples</a>
+      <a href="formulaire-en.html" class="btn-header">Create my song</a>
+
+      <!-- 🌍 Sélecteur de langue moderne -->
+      <div class="lang-switch">
+        <a href="index.html">FR</a>
+		<a href="index.html" class="active">EN</a>
+        <a href="index-es.html">ES</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-text">
+        <h1>Your child's song, <br><span>unique in the world</span> !</h1>
+        <p>A personalized song with your first name, your tastes and all its magic✨</p>
+        <a href="formulaire-en.html" class="btn-principal">Create my song now</a>
+      </div>
+      <div class="hero-image">
+        <img src="assets/child1.png" alt="Illustration enfant heureuse" />
+      </div>
+    </section>
+
+    <section id="fonctionnement" class="steps">
+      <h2>How does it work?</h2>
+      <div class="steps-container">
+        <div class="step">
+          <img src="assets/formulaire.png" alt="Icône formulaire" />
+          <h3>1. Fill out the form</h3>
+          <p>Include your child's first name, age, and what they like.</p>
+        </div>
+        <div class="step">
+          <img src="assets/guitar.png" alt="Icône musique" />
+          <h3>2. We compose the song</h3>
+          <p>In a few moments, a magical song is created.</p>
+        </div>
+        <div class="step">
+          <img src="assets/lecteur.png" alt="Icône play" />
+          <h3>3. Receive and listen!</h3>
+          <p>A song full of love to listen to and share ❤️</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="exemples" class="samples">
+  <h2>Example songs</h2>
+  <div class="sample-grid">
+
+    <div class="sample">
+      <img src="assets/child2.png" alt="Enfant 1" />
+      <button class="btn-play" data-audio="assets/audio1en.wav">▶ Listen</button>
+    </div>
+
+    <div class="sample">
+      <img src="assets/child3.png" alt="Enfant 2" />
+      <button class="btn-play" data-audio="assets/audio2en.wav">▶ Listen</button>
+    </div>
+
+    <div class="sample">
+      <img src="assets/child4.png" alt="Enfant 3" />
+      <button class="btn-play" data-audio="assets/audio3en.wav">▶ Listen</button>
+    </div>
+
+  </div>
+
+  <!-- Lecteur audio caché -->
+  <audio id="player" preload="none"></audio>
+</section>
+
+  </main>
+
+  <footer>
+    <p>© 2025 TuNota | Created with ❤️</p>
+  </footer>
+    <script src="script.js"></script>
+</body>
+</html>

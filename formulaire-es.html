@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Crear mi canción personalizada</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" href="assets/logo.png" type="image/png" />
+</head>
+
+<body class="formulaire-page">
+
+  <header>
+    <img src="assets/logo.png" alt="Logo" class="logo" />
+    <nav>
+      <a href="index-es.html">Inicio</a>
+      <a href="index-es.html#fonctionnement">Cómo funciona</a>
+      <a href="index-es.html#exemples">Ejemplos</a>
+
+      <!-- 🌍 Selector de idioma -->
+      <div class="lang-switch">
+        <a href="formulaire.html">FR</a>
+        <a href="formulaire-en.html">EN</a>
+        <a href="formulaire-es.html" class="active">ES</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="formulaire-container">
+    <section class="formulaire-box">
+      <h1>🎵 Crea tu canción personalizada 🎶</h1>
+      <p>Rellena la información a continuación para que podamos componer una canción mágica para tu hijo �?/p>
+
+      <form id="songForm">
+        <div class="form-group">
+          <label for="prenom">Nombre del niño</label>
+          <input type="text" id="prenom" name="prenom" placeholder="Ej: Valentina" required>
+        </div>
+
+        <div class="form-group">
+          <label for="age">Edad</label>
+          <input type="number" id="age" name="age" placeholder="Ej: 5" min="1" max="15" required>
+        </div>
+
+        <div class="form-group">
+          <label for="style">Estilo de canción</label>
+          <select id="style" name="style" required>
+            <option value="">Selecciona un estilo</option>
+            <option value="anniversaire">Cumpleaños 🎂</option>
+          </select>
+        </div>
+
+
+        <div class="form-group">
+          <label for="description">Lo que le gusta al niño</label>
+          <textarea id="description" name="description" rows="3" placeholder="Ej: Los caballos, el mar, los videojuegos..." required></textarea>
+        </div>
+
+        <div class="form-group">
+          <label for="parent">Nombre del padre/madre</label>
+          <input type="text" id="parent" name="parent" placeholder="Ej: María López" required>
+        </div>
+
+        <div class="form-group">
+          <label for="email">Correo electrónico</label>
+          <input type="email" id="email" name="email" placeholder="Ej: maria@gmail.com" required>
+        </div>
+
+        <div class="form-group">
+          <label for="telephone">Teléfono / WhatsApp</label>
+          <input type="tel" id="telephone" name="telephone" placeholder="Ej: +34 612 34 56 78" required>
+        </div>
+
+        <button type="submit" class="btn-principal">Enviar mi canción</button>
+      </form>
+
+      <p id="message" class="message"></p>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 TuNota | Creadas con ❤️</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
